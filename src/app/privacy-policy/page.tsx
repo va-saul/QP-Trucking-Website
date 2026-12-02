@@ -107,6 +107,7 @@ const sections = [
       "You can request access to the personal information we hold about you, or ask that it be corrected or deleted, by emailing " +
         org.privacyEmail +
         ". Some records must be retained to comply with insurance, tax, anti-fraud and financial record-keeping laws, and we will explain any such limitation in our response.",
+      "Step-by-step deletion instructions — including what to include in your request, how we verify your identity, the timeline and the records we must keep — are set out on our data deletion instructions page at /data-deletion.",
     ],
   },
 ];
@@ -156,6 +157,10 @@ export default function PrivacyPolicyPage() {
                 <a href={`mailto:${org.privacyEmail}`} className="font-semibold text-brand-500">
                   {org.privacyEmail}
                 </a>
+                . To request deletion of your information, follow our{" "}
+                <a href="/data-deletion" className="font-semibold text-brand-500 hover:underline">
+                  data deletion instructions
+                </a>
                 .
               </p>
             </div>
@@ -190,14 +195,19 @@ export default function PrivacyPolicyPage() {
               <p className="eyebrow text-brand-500">Questions about your data?</p>
               <p className="mt-3 text-[0.98rem] leading-relaxed text-steel-700">
                 Email <strong>{org.privacyEmail}</strong> or call <strong>{org.officePhoneDisplay}</strong>. We will
-                respond to verified requests in line with applicable law.
+                respond to verified requests in line with applicable law. To ask us to delete your personal
+                information, follow our{" "}
+                <a href="/data-deletion" className="font-semibold text-brand-500 hover:underline">
+                  data deletion instructions
+                </a>
+                .
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <Btn href={`mailto:${org.privacyEmail}`} variant="primary" withArrow>
                   Email the privacy team
                 </Btn>
-                <Btn href="/contact" variant="outlineDark">
-                  Contact QP
+                <Btn href="/data-deletion" variant="outlineDark">
+                  Data deletion instructions
                 </Btn>
               </div>
             </div>

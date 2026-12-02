@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/contact", priority: 0.8, freq: "yearly" },
     { path: "/insights", priority: 0.7, freq: "weekly" },
     { path: "/privacy-policy", priority: 0.3, freq: "yearly" },
+    { path: "/data-deletion", priority: 0.3, freq: "yearly" },
   ];
 
   const serviceRoutes = [

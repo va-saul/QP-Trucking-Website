@@ -30,6 +30,7 @@ const columns = [
       { label: "Get started", href: "/get-started" },
       { label: "Contact", href: "/contact" },
       { label: "Privacy policy", href: "/privacy-policy" },
+      { label: "Data deletion", href: "/data-deletion" },
     ],
   },
 ];
@@ -120,6 +121,9 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-5">
             <Link href="/privacy-policy" className="hover:text-white">
               Privacy policy
+            </Link>
+            <Link href="/data-deletion" className="hover:text-white">
+              Data deletion
             </Link>
             <Link href="/faq" className="hover:text-white">
               FAQ
